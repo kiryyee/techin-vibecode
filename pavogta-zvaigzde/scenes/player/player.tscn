@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://bun2u6mng2qfp"]
+
+[ext_resource type="Script" uid="uid://dwh8nq44un00g" path="res://scripts/player/player.gd" id="1_dovo2"]
+[ext_resource type="Texture2D" uid="uid://cu1kghoco1k7s" path="res://assets/characters/placeholder_player.png" id="2_gmlin"]
+
+[node name="Player" type="CharacterBody2D" unique_id=1264017494]
+script = ExtResource("1_dovo2")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1685131877]
+texture = ExtResource("2_gmlin")
+offset = Vector2(0, -20)
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1316967291]
